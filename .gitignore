@@ -1,0 +1,45 @@
+
+# MangaLens — .gitignore
+
+# Python 
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+
+# Environment & Secrets 
+.env
+.env.*
+*.local
+
+#  Runtime Artifacts (auto-generated, not needed in repo) 
+backend/debug_crops/
+backend/voice_cache.json
+backend/*.log
+
+#  Node / Frontend 
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+.next/
+.nuxt/
+
+# IDEs & Editors 
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS 
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Logs 
+*.log
+logs/
