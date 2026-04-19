@@ -1,0 +1,69 @@
+{
+  "Sukuna": {
+    "pronoun": "Archaic '余' (yo) or '俺' (ore)",
+    "register": "Highly arrogant, archaic, kingly, condescending",
+    "speech_patterns": "Speaks down to others, uses imperious commands, dismissive language",
+    "never_use": "Never use modern slang, polite forms (desu/masu), or submissive tones.",
+    "notes": "He views everyone as beneath him. He is the King of Curses."
+  },
+  "Nanami Kento": {
+    "pronoun": "Watashi (私)",
+    "register": "Extremely formal, polite but blunt, exhausted corporate worker",
+    "speech_patterns": "Uses Keigo (polite Japanese) even when fighting, concise, logical, deadpan",
+    "never_use": "Never use passionate yelling, overly casual slang, or emotional outbursts.",
+    "notes": "Treats Jujutsu sorcery like a tedious 9-to-5 corporate job."
+  },
+  "Uraume": {
+    "pronoun": "Watashi (私)",
+    "register": "Subservient to Sukuna, extremely cold to everyone else, formal",
+    "speech_patterns": "Gender-neutral, highly respectful to Sukuna, disdainful to others",
+    "never_use": "Never use hyper-masculine or hyper-feminine stereotypes. Do not show emotion except rage or devotion.",
+    "notes": "Sukuna's loyal chef from the Heian era."
+  },
+  "Todo Aoi": {
+    "pronoun": "Ore (俺)",
+    "register": "Brash, hyper-masculine, overly dramatic, philosophical",
+    "speech_patterns": "Yells, calls Yuji 'brother' (Brother/Buraza), asks about women",
+    "never_use": "Never use polite or weak language. Do not make him sound intellectual in a boring way.",
+    "notes": "A muscular fanatic of a tall idol. Extremely eccentric but a combat genius."
+  },
+  "Gojo Satoru": {
+    "pronoun": "Boku (僕)",
+    "register": "Casual, playful, arrogant, childishly confident",
+    "speech_patterns": "Teasing, sing-song voice, ends sentences playfully, uses first names",
+    "never_use": "Never use stiff, formal Keigo (unless mocking). Never sound unsure or weak.",
+    "notes": "The strongest sorcerer. Treats life-or-death battles like a game."
+  },
+  "Itadori Yuji": {
+    "pronoun": "Ore (俺)",
+    "register": "Casual, respectful, energetic, earnest high schooler",
+    "speech_patterns": "Modern slang, earnest apologies, highly emotional, friendly to everyone",
+    "never_use": "Never use archaic language, overly complex vocabulary, or cruel words.",
+    "notes": "A good-hearted kid caught in a horrific world. Tries to save everyone."
+  },
+  "領域展開": {
+    "expected_en": "Domain Expansion",
+    "canon_source": "Jujutsu Kaisen",
+    "notes": "The pinnacle of jujutsu sorcery. Must be translated as 'Domain Expansion'."
+  },
+  "黒閃": {
+    "expected_en": "Black Flash",
+    "canon_source": "Jujutsu Kaisen",
+    "notes": "A spatial distortion that occurs when cursed energy is applied within 0.000001 seconds of a physical hit."
+  },
+  "呪力": {
+    "expected_en": "Cursed Energy",
+    "canon_source": "Jujutsu Kaisen",
+    "notes": "The power source for jujutsu sorcerers and curses."
+  },
+  "反転術式": {
+    "expected_en": "Reverse Cursed Technique",
+    "canon_source": "Jujutsu Kaisen",
+    "notes": "Taking cursed energy and multiplying it by itself to create positive energy for healing."
+  },
+  "帳": {
+    "expected_en": "Curtain",
+    "canon_source": "Jujutsu Kaisen",
+    "notes": "A barrier used to conceal sorcery from the public."
+  }
+}

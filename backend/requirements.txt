@@ -1,0 +1,7 @@
+manga-ocr
+flask
+flask-cors
+groq
+pillow
+mecab-python3
+unidic-lite
